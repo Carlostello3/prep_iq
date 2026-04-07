@@ -1,0 +1,20 @@
+# Node / frontend
+client/node_modules/
+client/dist/
+
+# .NET
+server/PrepIQ.Api/bin/
+server/PrepIQ.Api/obj/
+
+# SQLite database — local data, do not commit
+server/PrepIQ.Api/prepiq.db
+server/PrepIQ.Api/prepiq.db-shm
+server/PrepIQ.Api/prepiq.db-wal
+server/PrepIQ.Api/prepiq-devcert.pfx
+demo_profile_id.txt
+server/PrepIQ.Api/demo_profile_id.txt
+
+# Environment / OS
+.DS_Store
+.env
+.dotnet/
